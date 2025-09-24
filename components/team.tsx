@@ -27,11 +27,11 @@ const teamMembers = [
   },
   {
     name: "Mahbub Anam",
-    role: "Founding Member & Director of Technology & Systems Engineering",
+    role:  "Founding Member & Director of Technology & Systems Engineering",
     tagline:
-      "ML Engineer with expertise in environmental systems and climate modeling, driving technological innovation for sustainability.",
+      "Technology leader and security researcher specializing in low-level systems, secure infrastructure, and scalable software solutions — driving innovation in cybersecurity and systems engineering.",
     image: "/images/mahbub-anam.jpg",
-    skills: ["Climate Modeling", "Environmental Systems", "MATLAB", "Machine Learning"],
+    skills: ["Low-Level Systems", "OS Internals", "Cybersecurity", "Penetration Testing", "Backend Development", "DevSecOps", "Embedded Systems", "Intrusion Detection", "Server Automation", "Open-Source Tools"],
   },
   {
     name: "Nuren Tasnim",
