@@ -9,14 +9,14 @@ const teamMembers = [
     image: "/images/mirajul-islam.jpg",
     skills: ["Public Relations", "Leadership", "Research & Data Analysis"],
   },
-{
-  name: "Muaz Ibn Kamal",
-  role: "Founding Member & Executive Director",
-  tagline:
-    "Driven by curiosity and innovation, I explore the intersection of AI, robotics, and computer science to create sustainable and impactful technological solutions.",
-  image: "/images/muaz-ibn-kamal.jpg",
-  skills: ["Artificial Intelligence", "Machine Learning", "Robotics", "Software Development", "Creative Innovation"],
-}
+  {
+    name: "Muaz Ibn Kamal",
+    role: "Founding Member & Executive Director",
+    tagline:
+      "Driven by curiosity and innovation, I explore the intersection of AI, robotics, and computer science to create sustainable and impactful technological solutions.",
+    image: "/images/muaz-ibn-kamal.jpg",
+    skills: ["Artificial Intelligence", "Machine Learning", "Robotics", "Software Development", "Creative Innovation"],
+  },
 
   {
     name: "Rafi Ahamed Fida",
